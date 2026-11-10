@@ -1,0 +1,18 @@
+
+* {box-sizing:border-box} body {margin:0;background:#080a0d} p,h1,h2,h3 {margin:0}
+.slide {width:1920px;height:1080px;position:relative;overflow:hidden;background:#080a0d;color:#f4f4f2;font-family:"Helvetica Neue",Helvetica,sans-serif}
+.role-title {font-size:96px;font-weight:300;line-height:1.06;letter-spacing:-.025em}
+.role-heading {font-size:56px;font-weight:300;line-height:1.12}
+.role-body {font-size:44px;font-weight:300;line-height:1.3}
+.role-caption {font-size:28px;font-weight:300;line-height:1.25;color:#a9afb7}
+.kicker {position:absolute;left:96px;top:62px;letter-spacing:4px;text-transform:uppercase;color:#d4756d}
+.title {position:absolute;left:96px;top:132px;width:1728px}
+.footer {position:absolute;left:96px;top:1015px;width:1630px;font-size:24px;color:#a9afb7}
+.num {position:absolute;right:96px;top:1015px;font-size:24px;color:#a9afb7}
+a {color:inherit;text-decoration:none}
+.accent {color:#d4756d} .muted {color:#a9afb7}
+.panel {background:#171b21;border-radius:18px;padding:36px}
+.rule {height:3px;background:#d4756d}
+.notes {display:none}
+
+.slide {font-weight:300}

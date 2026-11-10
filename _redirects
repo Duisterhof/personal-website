@@ -12,3 +12,6 @@ https://www.bart-ai.com/*  https://bardienus.com/ 301!
 
 # Serve both spellings from the same preview without a self-redirect.
 /supersurfer /supersurfer/index.html 200
+
+# Workshop opening presentation.
+/corl_intro /corl_intro/ 301
