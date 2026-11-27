@@ -43,7 +43,7 @@
 
 <main class="page">
   <div class="id">
-    <img class="photo" id="avatar-img" src="images/avatar.jpg" alt="Portrait of Bardienus Duisterhof">
+    <img class="photo" src="images/avatar.jpg" alt="Portrait of Bardienus Duisterhof">
     <div>
       <h1>Bardienus Duisterhof</h1>
       <p class="titles">Postdoctoral Scholar, Stanford University<br>Working with <a href="https://jiajunwu.com/">Jiajun Wu</a> and <a href="https://stanford.edu/~gordonwz/">Gordon Wetzstein</a></p>
@@ -69,15 +69,17 @@
     <h2>News</h2>
     <ul class="news">
       <li><span class="d">Nov 2026</span><span>I completed my Ph.D. at CMU and joined Stanford as a postdoctoral scholar with Jiajun Wu and Gordon Wetzstein.</span></li>
+      <li><span class="d">Nov 2026</span><span><a href="https://pointzero-wm.github.io/">PointZero</a> was selected for an <strong>oral presentation</strong> at the NeurIPS 2026 <a href="https://neurips.cc/virtual/2026/loc/sydney/workshop/137517">Robot Learning with World Models</a> workshop!</span></li>
       <li><span class="d">Sept 2026</span><span><a href="https://pointzero-wm.github.io/">PointZero</a> has been accepted at <a href="https://nips.cc/">NeurIPS 2026</a>!</span></li>
       <li><span class="d">Sept 2026</span><span><a href="https://wiggleandgo.github.io/">Wiggle and Go!</a> has been accepted at <a href="https://www.corl.org/">CoRL 2026</a>!</span></li>
+      <li><span class="d">Sept 2026</span><span><a href="https://arxiv.org/abs/2609.03931">SPAR3S</a>, our work with NAVER Labs Europe on sparse auto-regressive scene generation, appeared at <a href="https://eccv.ecva.net/">ECCV 2026</a>.</span></li>
       <li><span class="d">Sept 2025</span><span><a href="https://rayst3r.github.io/">RaySt3R</a> has been accepted at <a href="https://nips.cc/">NeurIPS 2025</a>! See you in San Diego 🌴</span></li>
       <li><span class="d">June 2025</span><span>We are excited to release <a href="https://rayst3r.github.io/">RaySt3R</a>, a method for predicting novel depth maps for zero-shot object completion!</span></li>
-      <li><span class="d">Mar 2025</span><span>MASt3R-SfM has received the <strong>best student paper award</strong> at <a href="https://3dvconf.github.io/2025/">3DV 2025</a>! Thanks to all collaborators at <a href="https://europe.naverlabs.com/">Naver Labs Europe</a> 🧗</span></li>
     </ul>
     <details class="more">
       <summary>Earlier news</summary>
       <ul class="news">
+        <li><span class="d">Mar 2025</span><span>MASt3R-SfM has received the <strong>best student paper award</strong> at <a href="https://3dvconf.github.io/2025/">3DV 2025</a>! Thanks to all collaborators at <a href="https://europe.naverlabs.com/">Naver Labs Europe</a> 🧗</span></li>
         <li><span class="d">Dec 2024</span><span>MASt3R-SfM and DynOMo have been accepted at <a href="https://3dvconf.github.io/2025/">3DV 2025</a>!</span></li>
         <li><span class="d">Nov 2024</span><span>Thanks to the <a href="https://www.cs.cmu.edu/cmlh/2024-generative-ai-fellows">CMLH Fellowship in Generative AI in Healthcare</a> for generously supporting my research!</span></li>
         <li><span class="d">Sept 2024</span><span><a href="https://kth-rpl.github.io/cloth-splatting/">Cloth-Splatting</a> has been accepted at <a href="https://www.corl.org/">CoRL 2024</a>!</span></li>
@@ -147,14 +149,6 @@
 
 <script>
 (function () {
-  /* Portrait: alternate between the two photos across visits. */
-  var avatars = ['images/avatar.jpg', 'images/avatar_2.jpg'], last = null;
-  try { last = localStorage.getItem('avatarLast'); } catch (e) {}
-  var pool = avatars.filter(function (a) { return a !== last; });
-  var pick = pool[Math.floor(Math.random() * pool.length)] || avatars[0];
-  document.getElementById('avatar-img').src = pick;
-  try { localStorage.setItem('avatarLast', pick); } catch (e) {}
-
   /* Email: stored encoded, shown scrambled, revealed on request. */
   var box = document.getElementById('email'), out = document.getElementById('email-addr'), btn = document.getElementById('email-btn');
   var addr = atob(box.dataset.e).split('').reverse().join('');
